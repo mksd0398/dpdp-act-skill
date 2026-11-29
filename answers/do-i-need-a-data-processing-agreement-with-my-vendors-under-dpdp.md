@@ -1,7 +1,6 @@
 ---
 question: Do I need a data processing agreement with my cloud and SaaS vendors under the DPDP Act?
 date: 2026-11-24
-asked: https://github.com/Sharmistha-622/pnc-elc-platform/issues/186
 ---
 Yes. A Data Fiduciary may use a Data Processor for any activity related to offering goods or services "only under a valid contract" (s.8(2)), and the business stays responsible for everything the vendor does on its behalf, whatever the contract says (s.8(1)). Unlike the GDPR, the Act does not list mandatory clauses. The Rules add one: the contract must provide for reasonable security safeguards (Rule 6(1)(f)). These duties apply from **14 May 2027**.
 
@@ -20,8 +19,8 @@ What matters is whether the contract lets you meet duties the Act puts on you:
 - **Security.** You must protect data processed on your behalf by a processor with reasonable security safeguards (s.8(5)). Rule 6(1)(f) requires a contract provision on safeguards, and Rule 6(1)(b) covers access control on the processor's computer resources too.
 - **Stop on withdrawal.** When a person withdraws consent, you must cease and "cause its Data Processors to cease" processing within a reasonable time (s.6(6)).
 - **Erasure.** When the purpose ends, you must cause the processor to erase the data you gave it (s.8(7)(b)), unless a law requires you to keep it.
-- **Breach notice to you.** You must tell the Board and every affected person about a breach (s.8(6)). Under Rule 7 the Board gets a first intimation without delay and a detailed report within 72 hours of you becoming aware. A vendor that tells you a week later breaks your clock, so the contract should require prompt notice.
-- **Who has the data.** A person can ask you for the identities of all Data Fiduciaries and Data Processors you shared her data with (s.11(1)(b)). Keep a vendor list with sub-processors so you can answer.
+- **Breach notice to you.** You must tell the Board and every affected person about a breach (s.8(6)). Under Rule 7 the Board gets a first intimation without delay and a detailed report within 72 hours of you becoming aware. The 72 hours run from when you become aware. Whether a vendor's knowledge counts as yours is untested, and s.8(1) keeps you responsible either way, so the contract should require prompt notice.
+- **Who has the data.** A person who gave you consent, or volunteered her data under s.7(a), can ask for the identities of all Data Fiduciaries and Data Processors you shared her data with, and a description of what was shared (s.11(1)(b)). Keep a vendor list so you can answer; listing sub-processors is prudent, not required by the text.
 
 Rule-based points above: verify against the notified Gazette text.
 
@@ -35,7 +34,7 @@ The payroll vendor works on the HR platform's instructions, so it needs a contra
 
 The background-check agency gets a closer look. If it uses the data only for the HR platform's checks and deletes it after, treat it as a processor. If it keeps its own database, it is probably a separate Data Fiduciary, and the HR platform needs its own lawful basis under s.4(1) for sharing the candidate's data with it.
 
-Hosting in Mumbai is a choice, not a DPDP requirement. The Act only lets the Centre notify countries where transfers are restricted (s.16(1)), and none has been notified. Sector rules can still require local storage (s.16(2)).
+Hosting in Mumbai is a choice, not a DPDP requirement. The Act only lets the Centre notify countries where transfers are restricted (s.16(1)); check whether any notification has issued. Rule 15 adds that the Centre may set requirements for making data available to a foreign State. Sector rules can still require local storage (s.16(2)).
 
 ## What it costs to get wrong
 
@@ -43,7 +42,7 @@ No contract at all is a breach of s.8(2), which falls under the Schedule's resid
 
 ## What a GDPR-style DPA may miss
 
-Most vendor DPAs are written for the GDPR's Article 28 list, so they usually cover more than DPDP asks. Check them for India-specific gaps: a breach-notice period fast enough for Rule 7, deletion that also reaches backups, and a sub-processor list you can actually produce for s.11(1)(b).
+Most vendor DPAs are written for the GDPR's Article 28 list, so they usually cover more than DPDP asks. Check them for India-specific gaps: a breach-notice period fast enough for Rule 7, deletion that also reaches backups, and a vendor list you can actually produce for s.11(1)(b).
 
 > Not legal advice. Verify statutory text against the Gazette of India and consult qualified
 > Indian legal counsel before acting.
