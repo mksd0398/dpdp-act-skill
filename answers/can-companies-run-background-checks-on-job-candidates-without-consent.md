@@ -1,9 +1,8 @@
 ---
 question: Can companies run background checks on job candidates without consent under the DPDP Act?
 date: 2026-11-22
-asked: https://ongrid.in/blogs/?p=6907
 ---
-Possibly, but do not build on it. s.7(i) lets an employer process personal data without consent "for the purposes of employment", and hiring plausibly counts, but that reading is untested and checks that pull data from past employers, courts and databases sit at its edge. A candidate's own resume is safer ground under s.7(a). For the full background verification (BGV), take specific consent under s.6(1) with a notice under s.5(1). The Rules' duties are not enforceable before **14 May 2027**.
+Possibly, but do not build on it. s.7(i) lets an employer process personal data without consent "for the purposes of employment", and hiring plausibly counts, but that reading is untested and checks that pull data from past employers, courts and databases sit at its edge. A candidate's own resume is safer ground under s.7(a). For the full background verification (BGV), take specific consent under s.6(1) with a notice under s.5(1). The substantive Rules (3, 5 to 16, 22, 23) apply only from **14 May 2027**.
 
 ## Two lawful bases, and no third
 
@@ -20,7 +19,7 @@ A background check is the hard case. You call her last two employers, search cou
 
 Consent under s.6(1) must be "free, specific, informed, unconditional and unambiguous with a clear affirmative action". For a BGV that means a separate consent, not a line buried in the application form, naming what you will check and with whom. A notice under s.5(1) must come with or before it, saying what data, for what purpose, how to withdraw (s.6(4)) and how to complain to the Board. If a dispute ever reaches the Board, s.6(10) puts the burden of proving that notice and consent on you, so keep the signed or logged record.
 
-Making the offer conditional on a check is not a problem in itself. s.6(1) limits consent to data "necessary for such specified purpose", so ask only for what the role needs. A sales role does not need a credit report.
+Whether consent is "free" and "unconditional" under s.6(1) when the offer depends on it is untested, so keep the s.7(i) reading as a documented fallback. s.6(1) also limits consent to data "necessary for such specified purpose", so ask only for what the role needs. A sales role does not need a credit report.
 
 Consent has one more benefit for the candidate. The access and correction rights in s.11(1) and s.12(1) are worded for consent and s.7(a) processing. A candidate whose report wrongly says she was dismissed can then ask you to correct it under s.12(2).
 
@@ -32,7 +31,7 @@ Because the report drives a hire-or-reject decision, s.8(3) makes you ensure the
 
 ## Rejected candidates' data
 
-s.8(7) says erase once it is reasonable to assume the purpose is no longer served, unless another law requires you to keep it, and make the vendor erase too. Some HR guides cite a fixed 180-day deadline for rejected candidates. The Act sets none, and the Third Schedule periods under Rule 8(1) cover large e-commerce, gaming and social media platforms, not employers. Rule 8(3) separately asks you to keep personal data and processing logs for at least one year, so plan around that floor. Verify Rules 8(1) and 8(3) against the notified Gazette text.
+s.8(7) says erase once it is reasonable to assume the purpose is no longer served, unless another law requires you to keep it, and make the vendor erase too. The Act sets no fixed deadline for rejected candidates, and the Third Schedule periods under Rule 8(1) cover large e-commerce, gaming and social media platforms, not employers. Rule 8(3) separately asks you to keep personal data and processing logs for at least one year, so plan around that floor. Verify Rules 8(1) and 8(3) against the notified Gazette text.
 
 ## Worked example: a 60-person fintech hiring an accounts executive
 
