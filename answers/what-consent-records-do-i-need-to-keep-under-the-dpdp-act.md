@@ -3,13 +3,13 @@ question: What consent records do I need to keep under the DPDP Act, and can I k
 date: 2026-12-01
 asked: https://github.com/sreerevanth/Credsbanking/issues/88
 ---
-The DPDP Act does not list the fields of a consent log, but it puts the burden of proof on you: where consent is your basis and it is questioned in a proceeding, you must prove that a notice was given and that consent was given in line with the Act (s.6(10)). So for each consent, keep who gave it, the notice version and language shown, the purposes and data items, the action she took, and the time, plus any withdrawal. After a withdrawal, delete the data but keep a minimal stub as proof. These duties apply from **14 May 2027**.
+The DPDP Act does not list the fields of a consent log, but where consent is your basis and is questioned in a proceeding, you must prove that a notice was given and that consent was given in line with the Act (s.6(10)). So log who consented, the notice version and language, each purpose, the action taken, the time, and any withdrawal. After a withdrawal, erase the data unless a law requires you to keep it (s.8(7)); on our untested reading, keep at least the consent record for a year (Rule 8(3)). None of this binds before **14 May 2027**.
 
 ## Why the record is the compliance artefact
 
 s.6(10) says the Data Fiduciary "shall be obliged to prove that a notice was given by her to the Data Principal and consent was given by such Data Principal to the Data Fiduciary in accordance with the provisions of this Act and the rules made thereunder."
 
-If you cannot prove it, you are left with no lawful basis. The Act has only two: consent, or a listed legitimate use (s.4(1)). A breach without its own Schedule entry falls under the residual item: a penalty that "may extend to" Rs 50 crore (Schedule item 7). That is a ceiling, and the Board can impose a penalty only if it finds the breach significant (s.33(1)).
+The Act has only two bases: consent, or a listed legitimate use (s.4(1)). If you cannot prove consent in a proceeding, it fails as your basis, and unless a s.7 use covers the processing you have none. A breach without its own Schedule entry falls under the residual item: a penalty that "may extend to" Rs 50 crore (Schedule item 7). That is a ceiling, and the Board can impose a penalty only if it finds the breach significant (s.33(1)).
 
 ## What to record, and the provision each field proves
 
@@ -23,13 +23,13 @@ If you cannot prove it, you are left with no lawful basis. The Act has only two:
 | Withdrawal: time, channel, and when processors were told to stop | Withdrawal was as easy as giving consent (s.6(4)) and processing stopped within a reasonable time, including at processors (s.6(6)) |
 | For users from before commencement: when the catch-up notice went out | The notice owed under s.5(2) |
 
-s.6(10) applies only where consent is the basis. Data a person volunteers for a stated purpose can rest on s.7(a) instead, but s.7(a) covers only "the specified purpose for which the Data Principal has voluntarily provided her personal data". Record what that purpose was, or you cannot show where it ends.
+s.6(10) applies only where consent is the basis. Volunteered data can rest on s.7(a), which covers only "the specified purpose for which the Data Principal has voluntarily provided her personal data". Record what that purpose was, or you cannot show where it ends.
 
 ## After withdrawal: delete the data, keep the proof
 
 On withdrawal you must stop processing within a reasonable time, and make your processors stop (s.6(6)). You must also erase the data, and have your processors erase it, "unless retention is necessary for compliance with any law for the time being in force" (s.8(7)).
 
-That exception matters here. Rule 8(3) requires a Data Fiduciary to keep personal data, associated traffic data and other logs of the processing for at least one year from the date of that processing. On our reading, the consent and withdrawal entries are logs of the processing, so keeping them for a year is required, not just allowed. The Act says nothing on how long to keep proof of consent after that year. Keeping a minimal stub longer, to answer a later complaint, is a reasonable reading but untested. Keep that stub small: no documents, no answers, nothing you would not need to prove the consent.
+From 14 May 2027, Rule 8(3) requires a Data Fiduciary to keep personal data, associated traffic data and other logs of the processing for at least one year from the date of that processing. Read literally, that floor also covers the personal data itself, which pulls against s.8(7); which wins is untested. On the narrower reading used here, at least the consent and withdrawal entries are logs of the processing and must be kept for a year. The Act sets no period for keeping proof of consent, and a stub that identifies a person is still personal data that s.8(7) tells you to erase. Keep the stub small: no documents, no answers, nothing beyond what proves the consent.
 
 Rule 8(3) and Rule 3 come from the DPDP Rules, 2025: verify against the notified Gazette text before relying on them.
 
@@ -41,8 +41,8 @@ Two months later the owner taps "Withdraw" on the same screen. The app stops mat
 
 ## What is not required
 
-- **A particular format or tool.** Neither the Act nor the Rules prescribe a log schema. A database table works.
-- **A Consent Manager.** A person "may" use one (s.6(7)). You do not have to integrate one.
+- **A particular format or tool.** Neither the Act nor the Rules prescribe a log schema.
+- **A Consent Manager.** A person "may" use one (s.6(7)). On our reading, you do not have to integrate one.
 - **A Data Protection Officer.** Only a notified Significant Data Fiduciary must appoint one (s.10(2)(a)). Everyone else lists a contact person in the consent request (s.6(3)).
 
 Still open: there is no Board decision yet on what evidence satisfies s.6(10), or on how Rule 8(3) sits with erasure under s.8(7).
