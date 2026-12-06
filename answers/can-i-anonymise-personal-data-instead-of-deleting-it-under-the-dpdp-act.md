@@ -21,7 +21,7 @@ So these are **not** anonymisation:
 - Masking phone numbers but keeping date of birth, course, batch and city together.
 - Tokens that map back to the original record.
 
-Rule 6(1)(a) lists encryption, obfuscation, masking and virtual tokens as security safeguards for personal data. That tells you how the Rules treat them: protected personal data, still inside the Act, not data that has left it. Verify Rule 6 against the notified Gazette text before relying on its exact wording.
+Rule 6(1)(a) lists encryption, obfuscation, masking and virtual tokens as security safeguards for personal data. The Rules treat them as ways of securing personal data, which implies the data is still inside the Act. Verify Rule 6 against the notified Gazette text before relying on its exact wording.
 
 Real anonymisation means dropping direct identifiers, deleting any lookup key, and aggregating what is left so no row points to one person.
 
@@ -43,7 +43,7 @@ If the real aim is cohort analysis on data that still identifies people, look at
 
 The Rules on security safeguards, retention and erasure (Rules 6 and 8) and the research exemption (Rule 16) commence on **14 May 2027**. Build the job now; none of these Rules binds you before then.
 
-Calling data anonymised when it is not leaves you holding personal data you were meant to erase. Failing s.8(7) falls under the residual Schedule item, with a penalty that may extend to Rs 50 crore. If that "anonymised" table later leaks and can be re-identified, the s.8(5) security duty, with a ceiling of Rs 250 crore, and the s.8(6) breach notice duty come into play. All Schedule figures are ceilings, and the Board must first find the breach significant under s.33(1).
+Calling data anonymised when it is not leaves you holding personal data you were meant to erase. Failing s.8(7) falls under Schedule item 7, the residual item, with a penalty that may extend to Rs 50 crore. If that "anonymised" table later leaks and can be re-identified, the s.8(5) security duty, with a ceiling of Rs 250 crore, and the s.8(6) breach notice duty come into play. All Schedule figures are ceilings, and the Board must first find the breach significant under s.33(1).
 
 ## What to write down
 
