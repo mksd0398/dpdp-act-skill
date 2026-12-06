@@ -7,13 +7,13 @@ Yes, if the result truly identifies no one, but the Act gives you no anonymisati
 
 ## What the Act actually asks for
 
-Under s.8(7)(a) you must erase personal data when the person withdraws consent, or as soon as it is reasonable to assume the specified purpose is no longer served, whichever is earlier. Under s.12(3) you must erase it when she asks, unless you still need it for the specified purpose or a law requires you to keep it.
+Under s.8(7)(a) you must erase personal data, unless a law requires you to keep it, when the person withdraws consent, or as soon as it is reasonable to assume the specified purpose is no longer served, whichever is earlier. Under s.12(3) you must erase it when she asks, unless you still need it for the specified purpose or a law requires you to keep it.
 
 The Act does not define "erase". It lists "erasure or destruction" as kinds of processing in s.2(x), next to "adaptation" and "restriction". So anonymising is not erasure by name. The argument that it satisfies the duty runs through s.2(t): once nobody is identifiable, what remains is not personal data at all. That is a reading, not a holding.
 
 ## Anonymised versus masked
 
-The test in s.2(t) is identifiability "by or in relation to" the data. That wording is wide. If you or anyone else can link a record back to a person, it is still personal data.
+The test in s.2(t) is identifiability "by or in relation to" the data. That wording is wide, and the Act does not say who must be able to do the identifying. The safe reading, untested, is that if you or anyone else can link a record back to a person, it is still personal data.
 
 So these are **not** anonymisation:
 
@@ -43,7 +43,7 @@ If the real aim is cohort analysis on data that still identifies people, look at
 
 The Rules on security safeguards, retention and erasure (Rules 6 and 8) and the research exemption (Rule 16) commence on **14 May 2027**. Build the job now; none of these Rules binds you before then.
 
-Calling data anonymised when it is not leaves you holding personal data you were meant to erase. Failing s.8(7) falls under Schedule item 7, the residual item, with a penalty that may extend to Rs 50 crore. If that "anonymised" table later leaks and can be re-identified, the s.8(5) security duty, with a ceiling of Rs 250 crore, and the s.8(6) breach notice duty come into play. All Schedule figures are ceilings, and the Board must first find the breach significant under s.33(1).
+Calling data anonymised when it is not leaves you holding personal data you were meant to erase. Failing s.8(7) falls under Schedule item 7, the residual item, with a penalty that may extend to Rs 50 crore. If that "anonymised" table later leaks and can be re-identified, the s.8(5) security duty, with a ceiling of Rs 250 crore, and the s.8(6) breach notice duty, with a ceiling of Rs 200 crore, come into play. All Schedule figures are ceilings, and the Board must first find the breach significant under s.33(1).
 
 ## What to write down
 
